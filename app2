@@ -1,5 +1,5 @@
-from flask import Flask
-import random
+from flask import Flask, send_from_directory
+import random, os
 
 app = Flask(__name__)
 
@@ -16,6 +16,7 @@ datos_peliculas = [
 def home():
     return """<h1>Hola, mira un dato random de películas!!!</h1>
             <a href="/random_fact">¡Ver un dato aleatorio!</a>
+            <a href="/ruta_secreta">¡Descubre algo!</a>
 """
 
 
@@ -25,6 +26,13 @@ def datos_random():
     return f"""<p>{random.choice(datos_peliculas)}</p>
                 <a href="/"Volver</a>
 """
+
+@app.route("/ruta_secreta")
+def gatito():
+    img_name = random.choice(os.listdir('imagen'))
+    return send_from_directory('imagen', img_name)
+    
+
 
 if __name__ == "__main__":
     app.run(debug=True)
