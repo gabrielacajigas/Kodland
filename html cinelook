@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CineLook | Encuentra tu próxima película</title>
+    <meta name="description" content="CineLook te ayuda a encontrar tu próxima película según género, plataforma, año y calificación.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header class="encabezado" id="inicio">
+
+        <h1 class="logo">CINE<span>LOOK</span><span class="punto">.</span></h1>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#recomendador">Buscar películas</a>
+            <a href="#categorias">Géneros</a>
+            <a href="#favoritos">Recomendaciones</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- PORTADA -->
+
+        <section class="portada">
+
+            <div class="contenido-portada">
+
+                <p class="etiqueta">🍿 TU PRÓXIMA PELÍCULA TE ESPERA</p>
+
+                <h2>
+                    ¿Qué te gustaría
+                    <span>ver hoy?</span>
+                </h2>
+
+                <p class="texto-portada">
+                    Sabemos que elegir una película puede ser difícil.
+                    Cuéntanos qué te gusta y encuentra historias
+                    que se adapten a ti.
+                </p>
+
+                <a href="#recomendador" class="boton-principal">
+                    Encontrar películas
+                    <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="decoracion-portada">
+
+                <div class="icono-cine">🎬</div>
+
+                <div class="burbuja burbuja-uno">⭐</div>
+                <div class="burbuja burbuja-dos">🍿</div>
+
+                <p>Tu próxima historia favorita comienza aquí.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BUSCADOR -->
+
+        <section class="buscador">
+
+            <div class="titulo-seccion">
+
+                <p class="etiqueta">¿YA TIENES ALGO EN MENTE?</p>
+
+                <h2>Busca una película</h2>
+
+                <p>Escribe el nombre de una película, actor o palabra clave.</p>
+
+            </div>
+
+            <div class="barra-busqueda">
+
+                <span class="icono-busqueda">⌕</span>
+
+                <input
+                    type="text"
+                    id="busqueda"
+                    aria-label="Buscar  película, actor o palabra clave"
+                    placeholder="Ej. Interstellar, Tom Holland..."
+                >
+
+                <button id="buscar-texto">Buscar</button>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECOMENDADOR -->
+
+        <section class="recomendador" id="recomendador">
+
+            <div class="titulo-seccion">
+
+                <p class="etiqueta">PERSONALIZA TU BÚSQUEDA</p>
+
+                <h2>Encuentra tu película ideal</h2>
+
+                <p>
+                    Selecciona tus preferencias y nosotros
+                    te ayudaremos a encontrarla.
+                </p>
+
+            </div>
+
+
+            <div class="formulario">
+
+                <div class="campo">
+
+                    <label for="genero">🎭 Género cinematográfico</label>
+
+                    <select id="genero">
+
+                        <option value="">Todos los géneros</option>
+                        <option>Terror</option>
+                        <option>Romance</option>
+                        <option>Acción</option>
+                        <option>Comedia</option>
+                        <option>Ciencia ficción</option>
+                        <option>Drama</option>
+                        <option>Animación</option>
+                        <option>Fantasía</option>
+                        <option>Suspenso</option>
+                        <option>Aventura</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="plataforma">📺 Plataforma</label>
+
+                    <select id="plataforma">
+
+                        <option value="">Cualquier plataforma</option>
+                        <option>Netflix</option>
+                        <option>Disney+</option>
+                        <option>Max</option>
+                        <option>Prime Video</option>
+                        <option>Apple TV+</option>
+                        <option>Paramount+</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="anio">📅 Año de estreno</label>
+
+                    <select id="anio">
+
+                        <option value="">Cualquier año</option>
+                        <option value="2020-2026">2020 - 2026</option>
+                        <option value="2010-2019">2010 - 2019</option>
+                        <option value="2000-2009">2000 - 2009</option>
+                        <option value="1900-1999">Antes de 2000</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="calificacion">⭐ Calificación mínima</label>
+
+                    <select id="calificacion">
+
+                        <option value="">Sin preferencia</option>
+                        <option value="6">6 o más</option>
+                        <option value="7">7 o más</option>
+                        <option value="8">8 o más</option>
+                        <option value="9">9 o más</option>
+
+                    </select>
+
+                </div>
+
+
+                <button id="buscar" class="boton-principal boton-buscar">
+                    Encontrar películas ✨
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- TRÁILERS DEL MOMENTO -->
+
+        <section class="trailer" id="trailer">
+
+            <div class="titulo-seccion">
+                <p class="etiqueta">🎞️ TRÁILERS DEL MOMENTO</p>
+                <h2>Los estrenos más recientes</h2>
+                <p>Elige un tráiler y dale play.</p>
+            </div>
+
+            <div class="marco-video">
+                <iframe
+                    id="reproductor"
+                    title="Reproductor de tráilers"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="lista-trailers" id="lista-trailers">
+                <p class="cargando">Cargando tráilers...</p>
+            </div>
+
+        
+        <!-- CATEGORÍAS -->
+
+        <section class="categorias" id="categorias">
+
+            <div class="titulo-seccion">
+
+                <p class="etiqueta">EXPLORA TUS GUSTOS</p>
+
+                <h2>¿Qué te apetece ver?</h2>
+
+                <p>Explora diferentes géneros y descubre nuevas historias.</p>
+
+            </div>
+
+
+            <div class="lista-categorias">
+
+                <div class="categoria">
+                    <span>👻</span>
+                    <h3>Terror</h3>
+                    <p>Para los amantes del suspenso.</p>
+                </div>
+
+                <div class="categoria">
+                    <span>❤️</span>
+                    <h3>Romance</h3>
+                    <p>Historias que emocionan.</p>
+                </div>
+
+                <div class="categoria">
+                    <span>💥</span>
+                    <h3>Acción</h3>
+                    <p>Aventura y adrenalina.</p>
+                </div>
+
+                <div class="categoria">
+                    <span>🚀</span>
+                    <h3>Ciencia ficción</h3>
+                    <p>Más allá de la realidad.</p>
+                </div>
+
+                <div class="categoria">
+                    <span>😂</span>
+                    <h3>Comedia</h3>
+                    <p>Un buen motivo para reír.</p>
+                </div>
+
+                <div class="categoria">
+                    <span>🐉</span>
+                    <h3>Fantasía</h3>
+                    <p>Mundos extraordinarios.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULTADOS -->
+
+        <section class="resultados" id="favoritos">
+
+            <div class="titulo-seccion">
+
+                <p class="etiqueta">RECOMENDACIONES PARA TI</p>
+
+                <h2>Películas que podrían gustarte</h2>
+
+                <p>
+                    Aquí aparecerán las películas que coincidan
+                    con tus preferencias.
+                </p>
+
+            </div>
+
+
+            <div class="mensaje-resultados" id="lista-peliculas">
+
+                <span>🎥</span>
+
+                <h3>¡Tu próxima película está por descubrirse!</h3>
+
+                <p>
+                    Utiliza nuestro recomendador para encontrar
+                    películas que se adapten a tus gustos.
+                </p>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <h2>CINE<span>LOOK</span>.</h2>
+
+        <p>Menos tiempo buscando, más tiempo disfrutando del cine.</p>
+
+        <p class="copyright">© 2026 CineLook | Todos los derechos reservados.</p>
+
+    </footer>
+    <script src="script.js" defer></script>
+
+
+</body>
+
+</html>
